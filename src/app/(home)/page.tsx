@@ -22,6 +22,15 @@ export default async function Home({ searchParams }: PropsType) {
 
   return (
     <>
+      <div className="mb-6">
+        <h1 className="text-3xl font-bold text-dark dark:text-white">
+          Welcome to SamBuild Dashboard
+        </h1>
+        <p className="text-gray-600 dark:text-gray-400 mt-2">
+          Manage your projects and data with ease.
+        </p>
+      </div>
+
       <Suspense fallback={<OverviewCardsSkeleton />}>
         <OverviewCardsGroup />
       </Suspense>

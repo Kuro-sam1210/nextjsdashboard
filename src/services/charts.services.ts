@@ -7,31 +7,31 @@ export async function getDevicesUsedData(
   const data = [
     {
       name: "Desktop",
-      percentage: 0.65,
-      amount: 1625,
+      percentage: 0.72,
+      amount: 2156,
     },
     {
       name: "Tablet",
-      percentage: 0.1,
-      amount: 250,
+      percentage: 0.08,
+      amount: 239,
     },
     {
       name: "Mobile",
-      percentage: 0.2,
-      amount: 500,
+      percentage: 0.15,
+      amount: 448,
     },
     {
       name: "Unknown",
       percentage: 0.05,
-      amount: 125,
+      amount: 149,
     },
   ];
 
   if (timeFrame === "yearly") {
-    data[0].amount = 19500;
-    data[1].amount = 3000;
-    data[2].amount = 6000;
-    data[3].amount = 1500;
+    data[0].amount = 25874;
+    data[1].amount = 2867;
+    data[2].amount = 5376;
+    data[3].amount = 1793;
   }
 
   return data;
@@ -148,16 +148,16 @@ export async function getCampaignVisitorsData() {
   await new Promise((resolve) => setTimeout(resolve, 1000));
 
   return {
-    total_visitors: 784_000,
-    performance: -1.5,
+    total_visitors: 1_247_000,
+    performance: 2.8,
     chart: [
-      { x: "S", y: 168 },
-      { x: "S", y: 385 },
-      { x: "M", y: 201 },
-      { x: "T", y: 298 },
-      { x: "W", y: 187 },
-      { x: "T", y: 195 },
-      { x: "F", y: 291 },
+      { x: "S", y: 245 },
+      { x: "S", y: 412 },
+      { x: "M", y: 378 },
+      { x: "T", y: 521 },
+      { x: "W", y: 289 },
+      { x: "T", y: 367 },
+      { x: "F", y: 498 },
     ],
   };
 }
@@ -174,8 +174,8 @@ export async function getVisitorsAnalyticsData() {
 
 export async function getCostsPerInteractionData() {
   return {
-    avg_cost: 560.93,
-    growth: 2.5,
+    avg_cost: 387.45,
+    growth: -1.8,
     chart: [
       {
         name: "Google Ads",

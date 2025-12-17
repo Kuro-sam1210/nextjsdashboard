@@ -4,20 +4,20 @@ export async function getOverviewData() {
 
   return {
     views: {
-      value: 3456,
-      growthRate: 0.43,
+      value: 7892,
+      growthRate: 1.27,
     },
     profit: {
-      value: 4220,
-      growthRate: 4.35,
+      value: 15680,
+      growthRate: 8.92,
     },
     products: {
-      value: 3456,
-      growthRate: 2.59,
+      value: 1247,
+      growthRate: -3.14,
     },
     users: {
-      value: 3456,
-      growthRate: -0.95,
+      value: 5634,
+      growthRate: 5.67,
     },
   };
 }
@@ -28,35 +28,23 @@ export async function getChatsData() {
 
   return [
     {
-      name: "Jacob Jones",
+      name: "Alex Rivera",
       profile: "/images/user/user-01.png",
       isActive: true,
       lastMessage: {
-        content: "See you tomorrow at the meeting!",
+        content: "Let's discuss the new project tomorrow!",
         type: "text",
         timestamp: "2024-12-19T14:30:00Z",
         isRead: false,
       },
-      unreadCount: 3,
+      unreadCount: 5,
     },
     {
-      name: "Wilium Smith",
+      name: "Sarah Chen",
       profile: "/images/user/user-03.png",
-      isActive: true,
-      lastMessage: {
-        content: "Thanks for the update",
-        type: "text",
-        timestamp: "2024-12-19T10:15:00Z",
-        isRead: true,
-      },
-      unreadCount: 0,
-    },
-    {
-      name: "Johurul Haque",
-      profile: "/images/user/user-04.png",
       isActive: false,
       lastMessage: {
-        content: "What's up?",
+        content: "Got the files, thanks!",
         type: "text",
         timestamp: "2024-12-19T10:15:00Z",
         isRead: true,
@@ -64,28 +52,40 @@ export async function getChatsData() {
       unreadCount: 0,
     },
     {
-      name: "M. Chowdhury",
+      name: "Marcus Johnson",
+      profile: "/images/user/user-04.png",
+      isActive: true,
+      lastMessage: {
+        content: "How's the progress?",
+        type: "text",
+        timestamp: "2024-12-19T10:15:00Z",
+        isRead: false,
+      },
+      unreadCount: 1,
+    },
+    {
+      name: "Emma Davis",
       profile: "/images/user/user-05.png",
       isActive: false,
       lastMessage: {
-        content: "Where are you now?",
-        type: "text",
-        timestamp: "2024-12-19T10:15:00Z",
-        isRead: true,
-      },
-      unreadCount: 2,
-    },
-    {
-      name: "Akagami",
-      profile: "/images/user/user-07.png",
-      isActive: false,
-      lastMessage: {
-        content: "Hey, how are you?",
+        content: "Meeting at 3 PM?",
         type: "text",
         timestamp: "2024-12-19T10:15:00Z",
         isRead: true,
       },
       unreadCount: 0,
+    },
+    {
+      name: "Jordan Lee",
+      profile: "/images/user/user-07.png",
+      isActive: true,
+      lastMessage: {
+        content: "Check out this new feature!",
+        type: "text",
+        timestamp: "2024-12-19T10:15:00Z",
+        isRead: false,
+      },
+      unreadCount: 2,
     },
   ];
 }
