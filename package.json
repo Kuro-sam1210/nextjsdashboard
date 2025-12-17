@@ -1,4 +1,6 @@
 {
+  "name": "free-nextadmin-nextjs",
+  "version": "1.2.2",
   "name": "sambuild-dashboard",
   "version": "1.2.1",
   "private": true,
@@ -15,7 +17,7 @@
     "dayjs": "^1.11.13",
     "flatpickr": "^4.6.13",
     "jsvectormap": "^1.6.0",
-    "next": "^16.0.3",
+    "next": "16.0.10",
     "next-themes": "^0.4.4",
     "nextjs-toploader": "^3.7.15",
     "react": "^19.2.0",
